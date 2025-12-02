@@ -1,6 +1,6 @@
 # Multilingual Autoregressive Language Model
 
-A transformer-based causal language model trained from scratch on English, Hindi, and Bhojpuri languages, with fine-tuning capabilities for mathematical reasoning tasks.
+A transformer-based  language model trained from scratch on English, Hindi, and Bhojpuri languages, with fine-tuning capabilities for mathematical reasoning tasks.
 
 ## 🎯 Project Overview
 
