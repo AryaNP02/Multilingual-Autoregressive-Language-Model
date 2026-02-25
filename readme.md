@@ -2,7 +2,7 @@
 
 A transformer-based  language model trained from scratch on English, Hindi, and Bhojpuri languages, with fine-tuning capabilities for mathematical reasoning tasks.
 
-## 🎯 Project Overview
+##  Project Overview
 
 This project implements a 138M-parameter Qwen3-based autoregressive language model trained on 3.2B tokens across three languages. The model demonstrates multilingual text generation capabilities and can be fine-tuned for specific reasoning tasks.
 
@@ -14,7 +14,7 @@ This project implements a 138M-parameter Qwen3-based autoregressive language mod
 - **Fine-tuning Ready**: LoRA-based adaptation for mathematical reasoning tasks
 - **Comprehensive Evaluation**: Detailed perplexity and accuracy metrics across languages
 
-## 📊 Model Statistics
+##  Model Statistics
 
 | Metric | Value |
 |--------|-------|
@@ -35,7 +35,7 @@ This project implements a 138M-parameter Qwen3-based autoregressive language mod
 | Bhojpuri | 4.0 | 19 | 0.40 | 12.23% |
 | **Total** | **22.91** | **122** | **3.27** | **100%** |
 
-## 🏗️ Architecture
+##  Architecture
 
 The model uses a modified Qwen3 architecture with the following configuration:
 
@@ -47,7 +47,7 @@ The model uses a modified Qwen3 architecture with the following configuration:
 - **Tokenizer**: SentencePiece Unigram with 100% character coverage
 
 
-## 🚀 Getting Started
+## Launch 
 
 ### Prerequisites
 
@@ -123,7 +123,7 @@ python evaluation/eval_pretrain_kenlm.py
 # Evaluate fine-tuned model (see eval_finetuned.ipynb)
 ```
 
-## 📈 Results
+## Results
 
 ### Pretrained Model Performance
 
@@ -161,7 +161,7 @@ python evaluation/eval_pretrain_kenlm.py
 
 
 
-## 📝 Technical Details
+##  Technical Details
 
 ### Preprocessing Pipeline
 
